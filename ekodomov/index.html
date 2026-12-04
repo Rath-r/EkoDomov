@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="sk" data-theme="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Slovenská vzdelávacia hra o elektrine a rozpočte domácnosti.">
+  <meta name="color-scheme" content="light dark">
+  <title>EkoDomov – Každý watt sa počíta</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script type="module" src="./js/ui.js"></script>
+</head>
+<body>
+  <a class="skip" href="#obsah">Preskočiť na hlavný obsah</a>
+  <header class="site-header">
+    <div class="frame header-row">
+      <button class="brand" type="button" data-action="home">
+        <span class="brand-icon" aria-hidden="true">⌂</span> EkoDomov
+      </button>
+      <nav aria-label="Pomoc a nastavenia">
+        <button type="button" class="quiet" data-action="help">Ako hrať</button>
+        <button type="button" class="quiet" data-action="glossary">Slovník</button>
+        <button type="button" class="quiet" data-action="settings">Nastavenia</button>
+      </nav>
+    </div>
+  </header>
+  <main id="obsah" class="frame" tabindex="-1">
+    <h1 tabindex="-1">EkoDomov</h1>
+    <noscript>Na hranie EkoDomova zapni v prehliadači JavaScript.</noscript>
+  </main>
+  <div id="status" class="status frame" role="status" aria-atomic="true"></div>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <dialog id="overlay" aria-labelledby="overlay-title"></dialog>
+</body>
+</html>
